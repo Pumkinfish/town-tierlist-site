@@ -396,6 +396,8 @@
   </div>
 
   <script>
+    const MAX_BONUS = 10;
+
     const statConfig = [
       { key: "damage", label: "Damage", max: 20 },
       { key: "fireRate", label: "Fire Rate", max: 15 },
@@ -416,18 +418,20 @@
         variants: [
           {
             name: "P90 (No Attachments)",
-            img: "P90Base.png",
+            img: "images/P90Base.png",
             stats: {
               damage: 11, fireRate: 14, recoilControl: 11, weight: 7, armorHandling: 6,
-              reloadSpeed: 5, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5
+              reloadSpeed: 5, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5,
+              bonus: 3
             }
           },
           {
             name: "P90 (Heavy Suppressor, Combo Laser, Romeo Sight)",
-            img: "P90Attached.png",
+            img: "images/P90Attached.png",
             stats: {
               damage: 11, fireRate: 14, recoilControl: 13, weight: 5, armorHandling: 6,
-              reloadSpeed: 5, ammoCount: 4, soundLevel: 3, runSpeed: 3, zombieTest: 5
+              reloadSpeed: 5, ammoCount: 4, soundLevel: 3, runSpeed: 3, zombieTest: 5,
+              bonus: 3
             }
           }
         ]
@@ -438,18 +442,20 @@
         variants: [
           {
             name: "AG-18c (No Attachments)",
-            img: "AG18c.png",
+            img: "images/AG18c.png",
             stats: {
               damage: 10, fireRate: 14, recoilControl: 7, weight: 15, armorHandling: 6,
-              reloadSpeed: 6, ammoCount: 2, soundLevel: 2, runSpeed: 5, zombieTest: 3
+              reloadSpeed: 6, ammoCount: 2, soundLevel: 2, runSpeed: 5, zombieTest: 3,
+              bonus: 0
             }
           },
           {
             name: "AG-18c (Oil Filter, Combo Laser, Romeo Sight, Extend Stock)",
-            img: "AG18cAttached.png",
+            img: "images/AG18cAttached.png",
             stats: {
               damage: 10, fireRate: 14, recoilControl: 13, weight: 15, armorHandling: 6,
-              reloadSpeed: 6, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 5
+              reloadSpeed: 6, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 5,
+              bonus: 0
             }
           }
         ]
@@ -460,18 +466,20 @@
         variants: [
           {
             name: "AG-19 (No Attachments)",
-            img: "AG19.png",
+            img: "images/AG19.png",
             stats: {
               damage: 10, fireRate: 14, recoilControl: 7, weight: 15, armorHandling: 5,
-              reloadSpeed: 6, ammoCount: 2, soundLevel: 2, runSpeed: 5, zombieTest: 3
+              reloadSpeed: 6, ammoCount: 2, soundLevel: 2, runSpeed: 5, zombieTest: 3,
+              bonus: 5
             }
           },
           {
             name: "AG-19 (Heavy Suppresor, Combo Laser, Romeo Sight)",
-            img: "AG19Attached.png",
+            img: "images/AG19Attached.png",
             stats: {
               damage: 10, fireRate: 14, recoilControl: 13, weight: 15, armorHandling: 5,
-              reloadSpeed: 6, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 3
+              reloadSpeed: 6, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 3,
+              bonus: 5
             }
           }
         ]
@@ -482,18 +490,20 @@
         variants: [
           {
             name: "Mac-10 (No Attachments)",
-            img: "Mac10.png",
+            img: "images/Mac10.png",
             stats: {
               damage: 10, fireRate: 15, recoilControl: 5, weight: 8, armorHandling: 6,
-              reloadSpeed: 8, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 2
+              reloadSpeed: 8, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 2,
+              bonus: 7
             }
           },
           {
             name: "Mac-10 (Heavy Suppressor, Combo Laser, Romeo Sight, Hera QCR Front Grip, Extended Stock)",
-            img: "Mac10Attached.png",
+            img: "images/Mac10Attached.png",
             stats: {
               damage: 8, fireRate: 15, recoilControl: 8, weight: 6, armorHandling: 6,
-              reloadSpeed: 8, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 3
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 3,
+              bonus: 7
             }
           }
         ]
@@ -504,18 +514,20 @@
         variants: [
           {
             name: "Maxim 9",
-            img: "Maxim9.png",
+            img: "images/Maxim9.png",
             stats: {
               damage: 11, fireRate: 12, recoilControl: 13, weight: 10, armorHandling: 6,
-              reloadSpeed: 8, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 5
+              reloadSpeed: 8, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 5,
+              bonus: 0
             }
           },
           {
             name: "Maxim 9 (N/A)",
-            img: "Maxim9.png",
+            img: "images/Maxim9.png",
             stats: {
               damage: 11, fireRate: 12, recoilControl: 13, weight: 10, armorHandling: 6,
-              reloadSpeed: 8, ammoCount: 2, soundLevel: 4, runSpeed: 5, zombieTest: 5
+              reloadSpeed: 8, ammoCount: 2, soundLevel: 4, runSpeed: 5, zombieTest: 5,
+              bonus: 0
             }
           }
         ]
@@ -526,18 +538,20 @@
         variants: [
           {
             name: "MP5",
-            img: "MP5.png",
+            img: "images/MP5.png",
             stats: {
               damage: 9, fireRate: 12, recoilControl: 13, weight: 8, armorHandling: 7,
-              reloadSpeed: 8, ammoCount: 3, soundLevel: 3, runSpeed: 4, zombieTest: 3
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 3, runSpeed: 4, zombieTest: 3,
+              bonus: 7
             }
           },
           {
             name: "MP5 (Extended Stock, Hera QCR Front Grip, Heavy Suppressor, Combo Laser, Romeo Sight)",
-            img: "MP5Attached.png",
+            img: "images/MP5Attached.png",
             stats: {
               damage: 9, fireRate: 12, recoilControl: 15, weight: 7, armorHandling: 7,
-              reloadSpeed: 8, ammoCount: 3, soundLevel: 4, runSpeed: 2, zombieTest: 3
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 4, runSpeed: 2, zombieTest: 3,
+              bonus: 7
             }
           }
         ]
@@ -548,18 +562,20 @@
         variants: [
           {
             name: "TMP",
-            img: "TMp.png",
+            img: "images/TMp.png",
             stats: {
               damage: 9, fireRate: 12, recoilControl: 13, weight: 8, armorHandling: 5,
-              reloadSpeed: 9, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 4
+              reloadSpeed: 9, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 4,
+              bonus: 6
             }
           },
           {
             name: "TMP (Extended Stock, Hera QCR Front Grip, Heavy Suppressor, Combo Laser, Romeo Sight)",
-            img: "TMPAttached.png",
+            img: "images/TMPAttached.png",
             stats: {
               damage: 9, fireRate: 12, recoilControl: 15, weight: 8, armorHandling: 5,
-              reloadSpeed: 9, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 4
+              reloadSpeed: 9, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 4,
+              bonus: 6
             }
           }
         ]
@@ -570,18 +586,20 @@
         variants: [
           {
             name: "Barret M82A3",
-            img: "Bar.png",
+            img: "images/Bar.png",
             stats: {
               damage: 20, fireRate: 6, recoilControl: 2, weight: 2, armorHandling: 10,
-              reloadSpeed: 1, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 4
+              reloadSpeed: 1, ammoCount: 2, soundLevel: 3, runSpeed: 5, zombieTest: 4,
+              bonus: 3
             }
           },
           {
             name: "Barret M82A3 (Professional Scope, Bipod, Range Finder)",
-            img: "BarAttached.png",
+            img: "images/BarAttached.png",
             stats: {
               damage: 20, fireRate: 6, recoilControl: 2, weight: 1, armorHandling: 10,
-              reloadSpeed: 1, ammoCount: 2, soundLevel: 4, runSpeed: 3, zombieTest: 2
+              reloadSpeed: 1, ammoCount: 2, soundLevel: 4, runSpeed: 3, zombieTest: 2,
+              bonus: 3
             }
           }
         ]
@@ -592,18 +610,20 @@
         variants: [
           {
             name: "GM6 Lynx",
-            img: "GM6.png",
+            img: "images/GM6.png",
             stats: {
               damage: 20, fireRate: 8, recoilControl: 1, weight: 2, armorHandling: 9,
-              reloadSpeed: 1, ammoCount: 1, soundLevel: 3, runSpeed: 5, zombieTest: 2
+              reloadSpeed: 1, ammoCount: 1, soundLevel: 3, runSpeed: 5, zombieTest: 2,
+              bonus: 4
             }
           },
           {
             name: "GM6 Lynx (Professional Scope, Bipod, Range Finder)",
-            img: "GM6Lynx.png",
+            img: "images/GM6Lynx.png",
             stats: {
               damage: 20, fireRate: 8, recoilControl: 1, weight: 1, armorHandling: 9,
-              reloadSpeed: 1, ammoCount: 1, soundLevel: 4, runSpeed: 3, zombieTest: 2
+              reloadSpeed: 1, ammoCount: 1, soundLevel: 4, runSpeed: 3, zombieTest: 2,
+              bonus: 4
             }
           }
         ]
@@ -614,18 +634,20 @@
         variants: [
           {
             name: "AR 10",
-            img: "AR10.png",
+            img: "images/AR10.png",
             stats: {
               damage: 14, fireRate: 10, recoilControl: 10, weight: 3, armorHandling: 8,
-              reloadSpeed: 7, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 5
+              reloadSpeed: 7, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 5,
+              bonus: 2
             }
           },
           {
             name: "AR 10 (Romeo Sight, Combo Laser, Hera QCR Front Grip, Heavy Suppresor)",
-            img: "AR10Attached.png",
+            img: "images/AR10Attached.png",
             stats: {
               damage: 14, fireRate: 10, recoilControl: 15, weight: 2, armorHandling: 8,
-              reloadSpeed: 7, ammoCount: 2, soundLevel: 4, runSpeed: 2, zombieTest: 5
+              reloadSpeed: 7, ammoCount: 2, soundLevel: 4, runSpeed: 2, zombieTest: 5,
+              bonus: 2
             }
           }
         ]
@@ -636,18 +658,20 @@
         variants: [
           {
             name: "AA-50 BR",
-            img: "AA50.png",
+            img: "images/AA50.png",
             stats: {
               damage: 17, fireRate: 12, recoilControl: 5, weight: 3, armorHandling: 8,
-              reloadSpeed: 7, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 3
+              reloadSpeed: 7, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 3,
+              bonus: 4
             }
           },
           {
             name: "AA-50 BR (Romeo Sight, Combo Laser, Hera CQR Front Grip, Heavy Suppressor)",
-            img: "AA50Attached.png",
+            img: "images/AA50Attached.png",
             stats: {
               damage: 17, fireRate: 12, recoilControl: 10, weight: 2, armorHandling: 8,
-              reloadSpeed: 7, ammoCount: 2, soundLevel: 4, runSpeed: 2, zombieTest: 3
+              reloadSpeed: 7, ammoCount: 2, soundLevel: 4, runSpeed: 2, zombieTest: 3,
+              bonus: 4
             }
           }
         ]
@@ -658,18 +682,20 @@
         variants: [
           {
             name: "ACR-M",
-            img: "ACRM.png",
+            img: "images/ACRM.png",
             stats: {
               damage: 15, fireRate: 12, recoilControl: 8, weight: 3, armorHandling: 8,
-              reloadSpeed: 5, ammoCount: 3, soundLevel: 3, runSpeed: 4, zombieTest: 3
+              reloadSpeed: 5, ammoCount: 3, soundLevel: 3, runSpeed: 4, zombieTest: 3,
+              bonus: 3
             }
           },
           {
             name: "ACR-M (AEMS Sight, Combo Laser, Hera CQR Front Grip, Heavy Suppressor)",
-            img: "ACRMAttached.png",
+            img: "images/ACRMAttached.png",
             stats: {
               damage: 15, fireRate: 12, recoilControl: 9, weight: 2, armorHandling: 8,
-              reloadSpeed: 5, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 3
+              reloadSpeed: 5, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 3,
+              bonus: 3
             }
           }
         ]
@@ -680,18 +706,20 @@
         variants: [
           {
             name: "AR-15",
-            img: "AR15.png",
+            img: "images/AR15.png",
             stats: {
               damage: 11, fireRate: 12, recoilControl: 8, weight: 3, armorHandling: 5,
-              reloadSpeed: 7, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 3
+              reloadSpeed: 7, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 3,
+              bonus: 2
             }
           },
           {
             name: "AR-15 (Kobra Sight, Combo Laser, Folding Grip, Compensator)",
-            img: "AR15Attached.png",
+            img: "images/AR15Attached.png",
             stats: {
               damage: 11, fireRate: 12, recoilControl: 9, weight: 2, armorHandling: 5,
-              reloadSpeed: 7, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 3
+              reloadSpeed: 7, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 3,
+              bonus: 2
             }
           }
         ]
@@ -702,26 +730,57 @@
         variants: [
           {
             name: "AK-103",
-            img: "ak103.png",
+            img: "images/ak103.png",
             stats: {
-              damage: 14, fireRate: 10, recoilControl: 9, weight: 3, armorHandling: 3,
-              reloadSpeed: 7, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5
+              damage: 14, fireRate: 10, recoilControl: 15, weight: 3, armorHandling: 3,
+              reloadSpeed: 7, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5,
+              bonus: 6
             }
           },
           {
             name: "AK-103 (EOTech Sight, Hera CQR Front Grip, Heavy Suppressor)",
-            img: "ak103Attached.png",
+            img: "images/ak103Attached.png",
             stats: {
-              damage: 14, fireRate: 10, recoilControl: 10, weight: 2, armorHandling: 3,
-              reloadSpeed: 7, ammoCount: 3, soundLevel: 2, runSpeed: 3, zombieTest: 5
+              damage: 14, fireRate: 10, recoilControl: 15, weight: 2, armorHandling: 3,
+              reloadSpeed: 7, ammoCount: 3, soundLevel: 2, runSpeed: 3, zombieTest: 5,
+              bonus: 6
             }
           }
         ]
-      },
+      }
     ];
 
-    function calcTotalScore(statsObj) {
+    function clampBonus(value) {
+      const num = Number(value);
+      if (!Number.isFinite(num) || num <= 0) return 0;
+      return Math.min(MAX_BONUS, Math.round(num));
+    }
+
+    function getBonusPoints(gun, variant) {
+      if (variant && variant.stats && variant.stats.bonus != null) {
+        return clampBonus(variant.stats.bonus);
+      }
+      if (variant && variant.bonus != null) {
+        return clampBonus(variant.bonus);
+      }
+      if (gun && gun.bonus != null) {
+        return clampBonus(gun.bonus);
+      }
+      return 0;
+    }
+
+    function calcBaseScore(statsObj) {
+      return Object.entries(statsObj).reduce((sum, [key, val]) => {
+        return key === "bonus" ? sum : sum + val;
+      }, 0);
+    }
+
+    function calcBaseScore(statsObj) {
       return Object.values(statsObj).reduce((sum, val) => sum + val, 0);
+    }
+
+    function calcTotalScore(gun, variant) {
+      return calcBaseScore(variant.stats) + getBonusPoints(gun, variant);
     }
 
     function getTier(score) {
@@ -754,7 +813,7 @@
       weaponsData.forEach((gun, index) => {
         const variantIdx = Math.min(activeViewMode, gun.variants.length - 1);
         const variant = gun.variants[variantIdx];
-        const score = calcTotalScore(variant.stats);
+        const score = calcTotalScore(gun, variant);
         const tier = getTier(score);
 
         sortedTiers[tier].push({
@@ -839,14 +898,17 @@
     function updateModalContent() {
       const gun = weaponsData[activeGunIndex];
       const variant = gun.variants[activeVariantIndex];
-      const score = calcTotalScore(variant.stats);
+      const bonus = getBonusPoints(gun, variant);
+      const score = calcTotalScore(gun, variant);
       const tier = getTier(score);
 
       document.getElementById('detailTitle').innerText = gun.name;
       document.getElementById('detailTierBadge').innerText = tier;
       document.getElementById('detailImg').src = variant.img;
       document.getElementById('detailVariantName').innerText = variant.name;
-      document.getElementById('detailTotalScore').innerText = `${score} / 100`;
+      document.getElementById('detailTotalScore').innerText = bonus > 0
+        ? `${score} / 100 (+${bonus})`
+        : `${score} / 100`;
 
       const statsContainer = document.getElementById('detailStats');
       statsContainer.innerHTML = '';
@@ -868,6 +930,22 @@
         `;
         statsContainer.appendChild(row);
       });
+
+      if (bonus > 0) {
+        const bonusPct = Math.min(100, Math.round((bonus / MAX_BONUS) * 100));
+        const bonusRow = document.createElement('div');
+        bonusRow.className = 'stat-row';
+        bonusRow.innerHTML = `
+          <div class="stat-meta">
+            <span>Bonus Points</span>
+            <span>+${bonus} / ${MAX_BONUS}</span>
+          </div>
+          <div class="stat-bar">
+            <div class="stat-fill" style="width: ${bonusPct}%;"></div>
+          </div>
+        `;
+        statsContainer.appendChild(bonusRow);
+      }
     }
 
     renderTierList();
