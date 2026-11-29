@@ -470,7 +470,7 @@
             stats: {
               damage: 10, fireRate: 14, recoilControl: 7, weight: 15, armorHandling: 5,
               reloadSpeed: 6, ammoCount: 2, soundLevel: 2, runSpeed: 5, zombieTest: 3,
-              bonus: 5
+              bonus: 0
             }
           },
           {
@@ -479,7 +479,7 @@
             stats: {
               damage: 10, fireRate: 14, recoilControl: 13, weight: 15, armorHandling: 5,
               reloadSpeed: 6, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 3,
-              bonus: 5
+              bonus: 0
             }
           }
         ]
@@ -636,7 +636,7 @@
             name: "AR 10",
             img: "images/AR10.png",
             stats: {
-              damage: 14, fireRate: 10, recoilControl: 10, weight: 3, armorHandling: 8,
+              damage: 14, fireRate: 10, recoilControl: 10, weight: 7, armorHandling: 8,
               reloadSpeed: 7, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 5,
               bonus: 2
             }
@@ -645,7 +645,7 @@
             name: "AR 10 (Romeo Sight, Combo Laser, Hera QCR Front Grip, Heavy Suppresor)",
             img: "images/AR10Attached.png",
             stats: {
-              damage: 14, fireRate: 10, recoilControl: 15, weight: 2, armorHandling: 8,
+              damage: 14, fireRate: 10, recoilControl: 15, weight: 6, armorHandling: 8,
               reloadSpeed: 7, ammoCount: 2, soundLevel: 4, runSpeed: 2, zombieTest: 5,
               bonus: 2
             }
@@ -660,7 +660,7 @@
             name: "AA-50 BR",
             img: "images/AA50.png",
             stats: {
-              damage: 17, fireRate: 12, recoilControl: 5, weight: 3, armorHandling: 8,
+              damage: 17, fireRate: 12, recoilControl: 5, weight: 7, armorHandling: 8,
               reloadSpeed: 7, ammoCount: 2, soundLevel: 3, runSpeed: 3, zombieTest: 3,
               bonus: 4
             }
@@ -669,7 +669,7 @@
             name: "AA-50 BR (Romeo Sight, Combo Laser, Hera CQR Front Grip, Heavy Suppressor)",
             img: "images/AA50Attached.png",
             stats: {
-              damage: 17, fireRate: 12, recoilControl: 10, weight: 2, armorHandling: 8,
+              damage: 17, fireRate: 12, recoilControl: 10, weight:62, armorHandling: 8,
               reloadSpeed: 7, ammoCount: 2, soundLevel: 4, runSpeed: 2, zombieTest: 3,
               bonus: 4
             }
@@ -684,7 +684,7 @@
             name: "ACR-M",
             img: "images/ACRM.png",
             stats: {
-              damage: 15, fireRate: 12, recoilControl: 8, weight: 3, armorHandling: 8,
+              damage: 15, fireRate: 12, recoilControl: 8, weight: 7, armorHandling: 8,
               reloadSpeed: 5, ammoCount: 3, soundLevel: 3, runSpeed: 4, zombieTest: 3,
               bonus: 3
             }
@@ -693,7 +693,7 @@
             name: "ACR-M (AEMS Sight, Combo Laser, Hera CQR Front Grip, Heavy Suppressor)",
             img: "images/ACRMAttached.png",
             stats: {
-              damage: 15, fireRate: 12, recoilControl: 9, weight: 2, armorHandling: 8,
+              damage: 15, fireRate: 12, recoilControl: 9, weight: 6, armorHandling: 8,
               reloadSpeed: 5, ammoCount: 3, soundLevel: 4, runSpeed: 3, zombieTest: 3,
               bonus: 3
             }
@@ -708,7 +708,7 @@
             name: "AR-15",
             img: "images/AR15.png",
             stats: {
-              damage: 11, fireRate: 12, recoilControl: 8, weight: 3, armorHandling: 5,
+              damage: 11, fireRate: 12, recoilControl: 8, weight: 7, armorHandling: 5,
               reloadSpeed: 7, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 3,
               bonus: 2
             }
@@ -717,7 +717,7 @@
             name: "AR-15 (Kobra Sight, Combo Laser, Folding Grip, Compensator)",
             img: "images/AR15Attached.png",
             stats: {
-              damage: 11, fireRate: 12, recoilControl: 9, weight: 2, armorHandling: 5,
+              damage: 11, fireRate: 12, recoilControl: 9, weight: 6, armorHandling: 5,
               reloadSpeed: 7, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 3,
               bonus: 2
             }
@@ -732,7 +732,7 @@
             name: "AK-103",
             img: "images/ak103.png",
             stats: {
-              damage: 14, fireRate: 10, recoilControl: 15, weight: 3, armorHandling: 3,
+              damage: 14, fireRate: 10, recoilControl: 15, weight: 7, armorHandling: 6,
               reloadSpeed: 7, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5,
               bonus: 6
             }
@@ -741,13 +741,61 @@
             name: "AK-103 (EOTech Sight, Hera CQR Front Grip, Heavy Suppressor)",
             img: "images/ak103Attached.png",
             stats: {
-              damage: 14, fireRate: 10, recoilControl: 15, weight: 2, armorHandling: 3,
+              damage: 14, fireRate: 10, recoilControl: 15, weight: 6, armorHandling: 6,
               reloadSpeed: 7, ammoCount: 3, soundLevel: 2, runSpeed: 3, zombieTest: 5,
               bonus: 6
             }
           }
         ]
-      }
+      },
+      {
+        id: "ak15",
+        name: "AK-15",
+        variants: [
+          {
+            name: "AK-15",
+            img: "images/AK15.png",
+            stats: {
+              damage: 15, fireRate: 10, recoilControl: 15, weight: 7, armorHandling: 8,
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5,
+              bonus: 5
+            }
+          },
+          {
+            name: "AK-15 (JGM4 Sight, Hera CQR Front Grip, Oil Filter)",
+            img: "images/AK15Attached.png",
+            stats: {
+              damage: 15, fireRate: 10, recoilControl: 15, weight: 6, armorHandling: 8,
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 2, runSpeed: 3, zombieTest: 5,
+              bonus: 5
+            }
+          }
+        ]
+      },
+      {
+        id: "ak47",
+        name: "AK-47",
+        variants: [
+          {
+            name: "AK-47",
+            img: "images/AK47.png",
+            stats: {
+              damage: 15, fireRate: 10, recoilControl: 14, weight: 8, armorHandling: 8,
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 2, runSpeed: 4, zombieTest: 5,
+              bonus: 5
+            }
+          },
+          {
+            name: "AK-47 (JGM4 Sight, Offset RK-2 Foregrip, Oil Filter)",
+            img: "images/AK47Attached.png",
+            stats: {
+              damage: 15, fireRate: 10, recoilControl: 15, weight: 6, armorHandling: 8,
+              reloadSpeed: 8, ammoCount: 3, soundLevel: 3, runSpeed: 3, zombieTest: 5,
+              bonus: 5
+            }
+          }
+        ]
+      },
     ];
 
     function clampBonus(value) {
